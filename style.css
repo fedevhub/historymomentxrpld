@@ -1,0 +1,166 @@
+body {
+    width: 100%;
+    overflow-x: hidden;
+    position: absolute;
+    height: 0px;
+}
+
+#home {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.562), rgba(0, 0, 0, 0.562)), url('Gambar\ WhatsApp\ 2025-06-22\ pukul\ 11.40.31_f436032e.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100vh;
+    background-position: center;
+}
+
+#home .container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 220px 20px;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    color: #f7f7f7;
+}
+
+.nav-link {
+    color: white;
+    font-size: 1rem;
+}
+
+.judul {
+    font-size: 2.8rem;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+
+}
+
+.subjudul {
+    font-size: 1.3rem;
+    color: white;
+    text-align: center;
+    margin-top: -1rem;
+}
+
+.button-wrapper {
+    display: flex;
+    justify-content: end;
+    margin-top: 2rem;
+}
+
+.card {
+    border-radius: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+    justify-content: center;
+    display: flex;
+}
+
+#about .container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 20px 20px;
+}
+
+.min-width-200px {
+    min-width: 300px;
+}
+
+
+.custom-table {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.custom-table th,
+.custom-table td {
+  border: 1px solid #333;
+}
+
+.table-scroll-wrapper {
+  overflow-x: auto;
+  padding-bottom: 1rem;
+}
+
+.table-scroll-inner {
+  display: flex;
+  flex-wrap: nowrap;
+}
+
+.table-wrapper {
+  min-width: 250px;
+  flex: 0 0 auto;
+}
+
+.footer {
+      background-color: #213448;
+      color: #ffffff;
+      padding: 3rem 2rem;
+      transform: translateY(10rem);
+
+    }
+
+    .footer-container {
+      max-width: 1100px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .footer h1 {
+      margin-bottom: 1rem;
+      color: #03a9f4;
+    }
+
+    .footer a {
+      display: block;
+      color: #ffffff;
+      text-decoration: none;
+      margin-bottom: 0.5rem;
+      font-size: 1.3rem;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    .footer form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .footer input,
+    .footer textarea {
+      padding: 0.6rem;
+      font-size: 1rem;
+      border: 1px solid #ced4da;
+      border-radius: 5px;
+    }
+
+    .footer button {
+      background-color: #0d6efd;
+      color: white;
+      border: none;
+      padding: 0.6rem;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .footer button:hover {
+      background-color: #0b5ed7;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+      color: #ffffff;
+    }
